@@ -1,8 +1,5 @@
 Here’s your content perfectly formatted as a professional **`README.md`** file 👇
 
----
-
-````markdown
 # 🚗 AI Vehicle Damage Quoter (Powered by Gemini Vision)
 
 A **responsive web application** designed to instantly calculate preliminary repair cost estimates for vehicle damage based on an uploaded image.  
