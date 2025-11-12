@@ -127,11 +127,3 @@ service cloud.firestore {
 * **Hosting:** Vercel / Firebase Hosting (Recommended)
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-Feel free to use, modify, and distribute with proper attribution.
-
----
-
